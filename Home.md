@@ -1,7 +1,9 @@
 Welcome to the MoviesApp wiki!
--Implemented TMDB API Using Retrofit
--Implemnted Room DB to save the WatchList Movies In
--Implemented the webview to display the movies' trailer in
+- Utilized TMDB API integration to provide up-to-date movie information 
+-Implemnted Room DB to save the Watchlist movies In.
+-Implemented the webview to display the movies' trailer in.
+-Enhanced navigation using fragment-based navigation.
+-Enhanced movie searching using seachview.
 
 
 
